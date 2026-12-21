@@ -30,7 +30,8 @@ Android -> API autenticada -> cola -> proveedor de vídeo -> almacenamiento -> e
 - [x] Interfaz móvil estática.
 - [x] Manifiesto PWA y caché básica.
 - [ ] Publicación HTTPS y prueba en Android.
-- [ ] Backend seguro y autenticación.
+- [x] Base del backend seguro para Cloudflare Workers y token de acceso.
+- [ ] Desplegar Worker y configurar secretos.
 - [ ] Cola de tareas y almacenamiento.
 - [ ] Integración de generación de vídeo.
 - [ ] Historial, descargas, cuotas y monitoreo.
