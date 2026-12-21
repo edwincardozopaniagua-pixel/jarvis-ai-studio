@@ -4,7 +4,7 @@ Proyecto para crear un estudio de IA accesible desde Android, con procesamiento 
 
 ## Estado actual
 
-**Fase 0 — base móvil:** interfaz inicial estática. Todavía no genera vídeos ni llama a modelos de IA. No introduzcas claves API en el navegador.
+**Fase 1 — interfaz publicada:** PWA estática disponible en GitHub Pages. **Fase 2 — base backend:** Worker de Cloudflare y rutas protegidas preparados; aún falta desplegarlo y configurar las claves de forma segura. La generación real no está activa.
 
 ## Objetivos
 
@@ -26,6 +26,9 @@ Abre `index.html` desde un alojamiento web estático con HTTPS. Para instalarla 
 - `manifest.webmanifest`: metadatos de instalación.
 - `service-worker.js`: caché básica de la interfaz.
 - `docs/ARCHITECTURE.md`: arquitectura y siguientes pasos.
+- `backend/worker.js`: API en la nube para salud, envío y consulta de trabajos.
+- `backend/wrangler.toml`: configuración inicial de Cloudflare Workers.
+- `docs/CLOUD_BACKEND_SETUP.md`: guía para activar el backend.
 
 ## Seguridad
 
@@ -33,4 +36,4 @@ No guardes tokens, contraseñas ni claves API en archivos públicos, JavaScript 
 
 ## Próximo paso
 
-Elegir y configurar un proveedor de backend y un proveedor de generación de vídeo. Hasta entonces, el botón de demostración solo valida la entrada y muestra el estado de conexión pendiente.
+Desplegar el Worker, configurar secretos y elegir un modelo text-to-video compatible. La generación puede tener costo por segundo o por salida; no se ejecutará sin revisar el precio y confirmar.
