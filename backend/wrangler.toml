@@ -1,0 +1,7 @@
+name = "jarvis-ai-studio-api"
+main = "worker.js"
+compatibility_date = "2026-12-21"
+
+[vars]
+# Set FAL_MODEL_ID as a Worker variable after choosing a compatible text-to-video model.
+# Set FAL_KEY and JARVIS_ACCESS_TOKEN as encrypted secrets, never here.
