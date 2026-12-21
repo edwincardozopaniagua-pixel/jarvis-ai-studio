@@ -72,7 +72,7 @@ export default {
           "Authorization": `Key ${env.FAL_KEY}`,
           "Content-Type": "application/json"
         },
-        body: JSON.stringify({ input: payload })
+        body: JSON.stringify(payload)
       });
 
       const result = await upstream.json().catch(() => ({}));
