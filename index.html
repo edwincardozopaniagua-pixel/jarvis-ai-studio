@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Jarvis AI Studio: estudio de creación con IA.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <title>Jarvis AI Studio</title>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-mark" aria-hidden="true">J</div>
+    <div><strong>JARVIS</strong><span>AI STUDIO</span></div>
+    <span class="status"><i></i> Prototipo</span>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <p class="eyebrow">TU ESPACIO CREATIVO</p>
+      <h1>¿Qué vamos a<br><em>crear hoy?</em></h1>
+      <p class="muted">Prepara una idea. La generación en la nube se conectará en una próxima fase.</p>
+    </section>
+
+    <section class="panel">
+      <label for="prompt">Describe el vídeo que imaginas</label>
+      <textarea id="prompt" rows="5" maxlength="1200" placeholder="Ejemplo: Un paisaje futurista al amanecer, cámara lenta, estilo cinematográfico..."></textarea>
+      <div class="field-meta"><span id="char-count">0 / 1200</span><span>Español compatible</span></div>
+      <button id="create-btn" type="button">Preparar proyecto <span aria-hidden="true">→</span></button>
+      <p id="notice" class="notice" role="status" aria-live="polite">La generación automática todavía no está conectada.</p>
+    </section>
+
+    <section class="cards" aria-label="Módulos">
+      <article class="mini-card"><span>01</span><h2>Guion</h2><p>Planificación de escenas y texto.</p><small>Próximamente</small></article>
+      <article class="mini-card"><span>02</span><h2>Vídeo IA</h2><p>Procesamiento mediante servicios en la nube.</p><small>Próximamente</small></article>
+      <article class="mini-card"><span>03</span><h2>Biblioteca</h2><p>Organización de tus proyectos.</p><small>Próximamente</small></article>
+    </section>
+    <footer>Jarvis AI Studio · Construido paso a paso</footer>
+  </main>
+  <script src="app.js" defer></script>
+  <script>
+    if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+      window.addEventListener('load', () => navigator.serviceWorker.register('./service-worker.js').catch(() => {}));
+    }
+  </script>
+</body>
+</html>
